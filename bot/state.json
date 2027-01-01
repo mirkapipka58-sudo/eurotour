@@ -3,8 +3,8 @@
   "_note": "Encrypted Telegram bot state. Do not edit manually. Secret: GitHub Actions STATE_SECRET.",
   "offset": 124880921,
   "bridge_since": "DLbx28NSw1kQ",
-  "nonce": "m7urOpBx7Frqs0l22qi1Rw==",
-  "ciphertext": "V9r5rrmlKHiHmIkcPjQudlDcztk4uRi/fmhsBvHya+ryu1ULrI++xVpZuwsgBZFaPlmn7rIat8SISKfwLGc2lODz3UpFo43ZaphpvyWP69Z5wo3G7FtyENVRgPbyvebcCxVPFZZ+lPUNVA1wOkvdCB3Wn5n4wjgysrno68MnmQmqmVGEkJs83m98nr9FZ7OJv0ynqt7KtAHsG3h37Z3+zO/d907N9tik8GaczgZtZp76vqk1hQtIbA2sBUCUK8k04UKhxGbo08vwhIdI",
-  "tag": "b8HdccD6Cy9o2y3kB6i0KQ0jq/DQuT4O+0NLpieLhqM=",
-  "updated_at": "2026-12-31T21:48:06Z"
+  "nonce": "OXOno3qnhiHSjCMH9IO/Dg==",
+  "ciphertext": "lMOgFNf9NFAv70s3qkityXZdSxSpEJgi0FS0XXqMyU8W/ij9nCaztgMSPSK6tym2eYb/juPZ7MXJh6m/YHlRzNFa/1M35z9Zs4tETC9eDrjgzp+68ZZ9Semf30ThBiZ8g3DOusjT/MxZZ5PmY/b0OMS9wMv+jcEGIBL3bz0DRyZdCoGMlQF1YgC3HvIBS3RwD0kHIU2gRjo8M4bR0UVAAhX9BmnAFFxLe3meCtGts06PJf6njoq2O23sypS2SigHqDzDKFTCQX37PpvE",
+  "tag": "ctdMWpS9+tXuHq5Hz1ex1QJYWrDwdeAUYpyp3C8RIH8=",
+  "updated_at": "2027-01-01T03:09:11Z"
 }
